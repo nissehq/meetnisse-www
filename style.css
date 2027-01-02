@@ -12,3 +12,7 @@ h1 { margin: 0 0 1.5rem; line-height: 0; }
 a { color: var(--towel); }
 footer { max-width: 40rem; width: 100%; margin: 0 auto; padding: 1.5rem;
   border-top: 1px solid #e0d8c8; color: var(--muted); font-size: 0.9rem; }
+.doc main { justify-content: flex-start; }
+.doc h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; }
+.doc h2 { font-size: 1.1rem; margin: 2.5rem 0 0.5rem; color: var(--towel); }
+.meta { color: var(--muted); }
